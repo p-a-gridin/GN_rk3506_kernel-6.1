@@ -18,24 +18,25 @@
 
 /**********display**********/
 &cma {
-	size = <0x2000000>;
+	size = <0x400000>; // уменьшил область под dma с 32мб до 4мб
+			   // /proc/meminfo: CmaTotal:2336, CmaAllocated:1760
 };
 
 &dsi {
-	status = "okay";
+	status = "disabled";
 };
 
-&dsi_dphy {
-	status = "okay";
-};
+// &dsi_dphy {
+// 	status = "okay";
+// };
 
-&dsi_in_vop {
-	status = "okay";
-};
+// &dsi_in_vop {
+// 	status = "okay";
+// };
 
-&route_dsi {
-	status = "okay";
-};
+// &route_dsi {
+// 	status = "okay";
+// };
 
 /**********ethernet**********/
 &gmac1 {
